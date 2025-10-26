@@ -19,9 +19,7 @@ spec:
           name: synergychat-testram
           resources:
             limits:
-              memory: 40000Mi
-            requests:
-              memory: 40000Mi
+              memory: 64Mi
           envFrom:
             - configMapRef:
                 name: synergychat-testram-configmap
